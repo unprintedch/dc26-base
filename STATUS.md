@@ -9,7 +9,7 @@
 - `nav`, `nav-drawer`, `nav-trigger`, `scroll-image`
 
 ## Functions
-- `dc26-block-register`, `dc26-enqueue`, `dc26-fonts`, `dc26-nav-render`
+- `dc26-block-register`, `dc26-compat`, `dc26-enqueue`, `dc26-fonts`, `dc26-nav-render`
 
 ## Version
 - **2.0.0** (2026-11-27) : socle minimal, BREAKING (voir CHANGELOG.md). v1 en maintenance sur la branche `v1`.

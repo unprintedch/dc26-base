@@ -3,6 +3,12 @@
 Semver. A child theme declares the minimum base version it needs (`DC26_BASE_MIN`).
 Per-site pinning is done with git tags (see CLAUDE.md, rule 5).
 
+## 2.1.0 — 2026-11-30
+
+### Added
+- `DC26_BASE_VERSION` (constante) et `functions/dc26-compat.php` : notice d'administration quand le `base-version` de l'enfant vise une autre version majeure que la base installée, ou une version plus récente. Aucun effet sur le front ni sur l'aspect d'un site.
+- Contrat parent/enfant écrit : `00_PILOTAGE/docs/contrat-parent-enfant.md` (blocs, champs ACF, classes, handles, slugs, hooks).
+
 ## 2.0.0 — 2026-11-27
 
 La base v2 est un socle minimal. Décisions : `docs/architecture-base-v2.md` (racine du projet). La v1 reste en maintenance sur la branche `v1` (dernier tag `v1.2.2`). Un site ne passe en v2 que le jour de sa migration : `deploy-base.sh` refuse un tag v2 tant que le `base-version` de l'enfant n'est pas en v2.
