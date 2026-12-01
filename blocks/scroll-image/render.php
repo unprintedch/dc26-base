@@ -21,11 +21,8 @@ $max_height   = (int) (get_field('max_height') ?: 50);
 $max_height_scrolled = (int) (get_field('max_height_scrolled') ?: 0);
 $link_home    = (bool) get_field('link_home');
 
-if ($is_preview) {
-    $label = $img_default ? esc_html($img_default['title']) : 'Image par défaut non définie';
-    echo '<div style="padding:1.5rem;background:#f5f6f7;text-align:center;border:1px dashed #B9C0C9;">';
-    echo '<strong>Image Scroll</strong> — ' . esc_html($label);
-    echo '</div>';
+if ($is_preview && !$img_default) {
+    echo '<p class="dc26-editor-notice">' . esc_html__('Image par défaut non définie.', 'dc26') . '</p>';
     return;
 }
 

@@ -39,21 +39,16 @@ $submenu_trigger = get_field('nav_submenu_trigger') ?: 'click';
 $class_name .= ' dc26-nav--' . esc_attr($orientation);
 $class_name .= ' dc26-nav--' . esc_attr($submenu_trigger);
 
-if ($is_preview) : ?>
-    <div class="admin-view-only flex items-center justify-center bg-slate-100 p-6 gap-3">
-        <span class="dashicons dashicons-list-view"></span>
-        <span>Nav — <?php
-            if ($nav_post) {
-                echo esc_html($nav_post->post_title) . ($is_fallback ? ' (menu le plus récent par défaut)' : '');
-            } else {
-                echo 'Aucun menu disponible';
-            }
-        ?></span>
-    </div>
-    <?php return;
-endif;
+// Éditeur : le vrai menu (même rendu que sur le site). Si aucun menu n'est choisi, une note l'indique.
+if ($is_preview && $is_fallback) {
+    echo '<p class="dc26-editor-notice">' . esc_html__('Aucun menu choisi : le menu le plus récent est affiché.', 'dc26') . '</p>';
+}
 
 if (!$nav_post) {
+    if ($is_preview) {
+        echo '<p class="dc26-editor-notice">' . esc_html__('Aucun menu de navigation disponible.', 'dc26') . '</p>';
+        return;
+    }
     if (current_user_can('edit_theme_options')) {
         echo '<p style="color:red;padding:1rem;">dc26/nav : aucun menu de navigation disponible.</p>';
     }

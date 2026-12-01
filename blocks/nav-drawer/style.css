@@ -90,6 +90,26 @@
     transform: none;
     width: 100%;
     height: auto;
-    min-height: 200px;
+    min-height: 0;
     box-shadow: none;
+    padding: 0.75rem 1rem;
+    border: 1px dashed currentColor;
+    border-radius: 4px;
+    opacity: 1;
+}
+
+.block-editor-iframe__body .dc26-nav-drawer::before,
+.block-editor-page .dc26-nav-drawer::before {
+    content: "Tiroir de navigation (menu mobile)";
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    opacity: 0.6;
+}
+
+.block-editor-iframe__body .dc26-nav-drawer .dc26-nav-drawer__content,
+.block-editor-page .dc26-nav-drawer .dc26-nav-drawer__content {
+    padding: 0;
+    gap: 0.75rem;
 }

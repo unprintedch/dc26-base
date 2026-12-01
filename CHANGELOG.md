@@ -3,6 +3,13 @@
 Semver. A child theme declares the minimum base version it needs (`DC26_BASE_MIN`).
 Per-site pinning is done with git tags (see CLAUDE.md, rule 5).
 
+## 2.1.1 — 2026-12-01
+
+### Changed (éditeur uniquement, aucun effet sur le front)
+- Aperçus de blocs dans l'éditeur fidèles au rendu : `dc26/nav` affiche le vrai menu, `dc26/nav-trigger` le vrai bouton burger, `dc26/scroll-image` la vraie image. Plus de gros bandeaux de remplacement.
+- `dc26/nav-drawer` : boîte compacte étiquetée dans l'éditeur (plus de hauteur minimale de 200 px).
+- Nouvelle classe d'éditeur `.dc26-editor-notice` pour les notes courtes (menu par défaut, image absente).
+
 ## 2.1.0 — 2026-11-30
 
 ### Added

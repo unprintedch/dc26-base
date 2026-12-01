@@ -28,14 +28,7 @@ if ($hide_on_mobile) {
     $class_name .= ' dc26-nav-trigger--hide-mobile';
 }
 
-if ($is_preview) : ?>
-    <div class="admin-view-only flex items-center justify-center bg-slate-100 p-6 gap-3">
-        <span class="dashicons dashicons-menu"></span>
-        <span>Nav Trigger — <?php echo esc_html($color_scheme); ?> / <?php echo esc_html($position); ?></span>
-    </div>
-    <?php return;
-endif; ?>
-
+?>
 <div
     id="<?php echo esc_attr($block_id); ?>"
     class="<?php echo esc_attr($class_name); ?>"
