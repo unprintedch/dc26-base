@@ -113,3 +113,17 @@
     padding: 0;
     gap: 0.75rem;
 }
+
+/* Éditeur : le tiroir est replié ; il s'ouvre (sous le header) quand on sélectionne le burger,
+   le tiroir ou un de ses blocs. Aperçu en flux normal, sans l'animation du tiroir réel. */
+.editor-styles-wrapper [data-type="dc26/nav-drawer"] {
+    display: none;
+}
+
+.editor-styles-wrapper:has(
+    [data-type="dc26/nav-trigger"].is-selected,
+    [data-type="dc26/nav-drawer"].is-selected,
+    [data-type="dc26/nav-drawer"].has-child-selected
+) [data-type="dc26/nav-drawer"] {
+    display: block;
+}

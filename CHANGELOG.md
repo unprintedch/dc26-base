@@ -3,6 +3,12 @@
 Semver. A child theme declares the minimum base version it needs (`DC26_BASE_MIN`).
 Per-site pinning is done with git tags (see CLAUDE.md, rule 5).
 
+## 2.1.2 — 2026-12-01
+
+### Changed (éditeur uniquement, aucun effet sur le front)
+- Le burger (`dc26/nav-trigger`) reste visible dans l'éditeur sur écran large.
+- Le tiroir (`dc26/nav-drawer`) est replié dans l'éditeur ; il s'ouvre sous le header quand on sélectionne le burger, le tiroir ou un de ses blocs (CSS `:has()`, sans JavaScript).
+
 ## 2.1.1 — 2026-12-01
 
 ### Changed (éditeur uniquement, aucun effet sur le front)
