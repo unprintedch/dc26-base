@@ -3,6 +3,11 @@
 Semver. A child theme declares the minimum base version it needs (`DC26_BASE_MIN`).
 Per-site pinning is done with git tags (see CLAUDE.md, rule 5).
 
+## 2.1.3 — 2026-12-01
+
+### Changed (éditeur uniquement, aucun effet sur le front)
+- Le burger (`dc26/nav-trigger`) a un contour pointillé et une pastille « crayon » dans l'éditeur, pour montrer qu'il est modifiable.
+
 ## 2.1.2 — 2026-12-01
 
 ### Changed (éditeur uniquement, aucun effet sur le front)
