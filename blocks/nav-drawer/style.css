@@ -88,11 +88,11 @@
 .block-editor-page .dc26-nav-drawer {
     position: relative;
     transform: none;
-    width: 100%;
+    width: min(var(--drawer-width, 420px), 100%);
     height: auto;
     min-height: 0;
     box-shadow: none;
-    padding: 0.75rem 1rem;
+    padding: 1.5rem 2rem;
     border: 1px dashed currentColor;
     border-radius: 4px;
     opacity: 1;
@@ -126,4 +126,15 @@
     [data-type="dc26/nav-drawer"].has-child-selected
 ) [data-type="dc26/nav-drawer"] {
     display: block;
+}
+
+/* Éditeur : le tiroir garde sa largeur réelle, du côté où il s'ouvre sur le site */
+.block-editor-iframe__body .dc26-nav-drawer--right,
+.block-editor-page .dc26-nav-drawer--right {
+    margin-left: auto;
+}
+
+/* Éditeur : les liens du menu ne sont pas cliquables (un clic sélectionne le bloc) */
+.editor-styles-wrapper .dc26-nav a {
+    pointer-events: none;
 }

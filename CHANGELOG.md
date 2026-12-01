@@ -3,6 +3,12 @@
 Semver. A child theme declares the minimum base version it needs (`DC26_BASE_MIN`).
 Per-site pinning is done with git tags (see CLAUDE.md, rule 5).
 
+## 2.1.4 — 2026-12-01
+
+### Changed (éditeur uniquement, aucun effet sur le front)
+- Tiroir (`dc26/nav-drawer`) : largeur réelle (`--drawer-width`, 420 px par défaut) et côté d'ouverture respectés, plus d'espace intérieur.
+- Liens du menu du tiroir non cliquables dans l'éditeur : un clic sélectionne le bloc.
+
 ## 2.1.3 — 2026-12-01
 
 ### Changed (éditeur uniquement, aucun effet sur le front)
